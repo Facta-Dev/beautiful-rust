@@ -6,6 +6,8 @@ All notable changes to this project are listed here. Versions follow
 
 ## [Unreleased]
 
+- Documented the pre-code design contract ([`PLAYBOOK_BLUEPRINT.md`](https://github.com/Facta-Dev/ai-coding-playbook/blob/main/PLAYBOOK_BLUEPRINT.md)) in the routing rule and README; corrected the series count to thirteen.
+
 ## [1.6.0] - 2026-11-08
 
 The Beautiful Rust MCP server, and a Codex and ChatGPT plugin that uses it. Thanks to
