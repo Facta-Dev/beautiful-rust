@@ -85,7 +85,7 @@ feature list of the newest version, and whether the crate exists.
 
 **Vercel (chosen 2026-11-08).** One Vercel Function on the Pro plan ($20/month), in the
 same account as the website. It runs the MCP SDK's Web-standard streamable HTTP
-transport, statelessly. Why Vercel over Cloudflare: the website and `beautifulrust.dev`
+transport, statelessly. Why Vercel over Cloudflare: the website and `beautiful-rust.dev`
 already live there, so the DNS doesn't move and there's one account. Hobby (free) is for
 non-commercial use only, so the server runs on Pro to be safe.
 
@@ -100,7 +100,7 @@ How it's built and deployed:
   `/.well-known/openai-apps-challenge`, and `/` itself.
 - crates.io answers are cached in memory for five minutes per warm instance (Fluid
   compute reuses instances), in place of Cloudflare's edge cache.
-- The domain is `mcp.beautifulrust.dev`, added to the Vercel project.
+- The domain is `mcp.beautiful-rust.dev`, added to the Vercel project.
 
 The comparison that first picked Cloudflare, kept for reference:
 

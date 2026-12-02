@@ -2,7 +2,7 @@
   "schema_version": 2,
   "diagram_type": "workflow",
   "meta": {
-    "title": "beautifulrust Auth Algorithm",
+    "title": "beautiful-rust Auth Algorithm",
     "quality_profile": "showcase",
     "output": "auth-algorithm.workflow.html"
   },

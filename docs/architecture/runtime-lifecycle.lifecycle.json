@@ -2,7 +2,7 @@
   "schema_version": 3,
   "diagram_type": "lifecycle",
   "meta": {
-    "title": "beautifulrust Runtime Lifecycle",
+    "title": "beautiful-rust Runtime Lifecycle",
     "output": "runtime-lifecycle.lifecycle.html",
     "animation": "trace",
     "quality_profile": "showcase"

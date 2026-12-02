@@ -2,7 +2,7 @@
   "schema_version": 1,
   "diagram_type": "sequence",
   "meta": {
-    "title": "beautifulrust Outbox Sequence",
+    "title": "beautiful-rust Outbox Sequence",
     "quality_profile": "showcase",
     "animation": "trace",
     "output": "outbox-sequence.sequence.html"

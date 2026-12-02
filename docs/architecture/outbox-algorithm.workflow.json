@@ -2,7 +2,7 @@
   "schema_version": 2,
   "diagram_type": "workflow",
   "meta": {
-    "title": "beautifulrust Outbox Algorithm",
+    "title": "beautiful-rust Outbox Algorithm",
     "quality_profile": "showcase",
     "output": "outbox-algorithm.workflow.html"
   },

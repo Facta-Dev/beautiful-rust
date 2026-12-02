@@ -7,7 +7,7 @@ paths:
   - "docs/**"
 ---
 
-# Playbooks for `beautifulrust` — load on demand
+# Playbooks for `beautiful-rust` — load on demand
 
 Before editing a skill, linter config, test or doc, read the playbook that
 governs it. Do not `@`-import a playbook: this rule is the routing entry and

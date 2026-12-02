@@ -391,7 +391,7 @@ BeautifulRust/
 │   ├── examples.json          context that lets fragment examples compile
 │   ├── package-openai-plugin.py   builds the ChatGPT / Codex directory ZIP
 │   └── build-mcp-data.py      builds the MCP server's search index and lint catalog
-├── mcp/                       MCP server (Vercel Function) at mcp.beautifulrust.dev
+├── mcp/                       MCP server (Vercel Function) at mcp.beautiful-rust.dev
 ├── benchmarks/
 │   └── cross-agent-2026-10/   Claude Code vs Codex, with and without the skills
 ├── docs/
@@ -510,19 +510,19 @@ are MIT licensed (see [LICENSE](LICENSE)). The crab is a crab, not the Rust masc
 
 Beautiful Rust is part of the Beautiful series for the facta playbooks:
 [beautiful-j2ee](https://github.com/Facta-Dev/beautiful-j2ee),
-[beautifulandroid](https://github.com/Facta-Dev/beautifulandroid),
-[beautifulcli](https://github.com/Facta-Dev/beautifulcli),
-[beautifuldevops](https://github.com/Facta-Dev/beautifuldevops),
-[beautifulelectron](https://github.com/Facta-Dev/beautifulelectron),
-[beautifulextension](https://github.com/Facta-Dev/beautifulextension),
-[beautifulgo](https://github.com/Facta-Dev/beautifulgo),
-[beautifulios](https://github.com/Facta-Dev/beautifulios),
-[beautifulmcp](https://github.com/Facta-Dev/beautifulmcp),
-[beautifulnodejs](https://github.com/Facta-Dev/beautifulnodejs),
-[beautifulpython](https://github.com/Facta-Dev/beautifulpython),
-[beautifulqt](https://github.com/Facta-Dev/beautifulqt),
-[beautifulreact](https://github.com/Facta-Dev/beautifulreact),
-[beautifulreactnative](https://github.com/Facta-Dev/beautifulreactnative).
+[beautiful-android](https://github.com/Facta-Dev/beautiful-android),
+[beautiful-cli](https://github.com/Facta-Dev/beautiful-cli),
+[beautiful-devops](https://github.com/Facta-Dev/beautiful-devops),
+[beautiful-electron](https://github.com/Facta-Dev/beautiful-electron),
+[beautiful-extension](https://github.com/Facta-Dev/beautiful-extension),
+[beautiful-go](https://github.com/Facta-Dev/beautiful-go),
+[beautiful-ios](https://github.com/Facta-Dev/beautiful-ios),
+[beautiful-mcp](https://github.com/Facta-Dev/beautiful-mcp),
+[beautiful-nodejs](https://github.com/Facta-Dev/beautiful-nodejs),
+[beautiful-python](https://github.com/Facta-Dev/beautiful-python),
+[beautiful-qt](https://github.com/Facta-Dev/beautiful-qt),
+[beautiful-react](https://github.com/Facta-Dev/beautiful-react),
+[beautiful-react-native](https://github.com/Facta-Dev/beautiful-react-native).
 
 ## License
 

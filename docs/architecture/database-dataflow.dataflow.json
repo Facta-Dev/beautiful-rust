@@ -2,7 +2,7 @@
   "schema_version": 1,
   "diagram_type": "dataflow",
   "meta": {
-    "title": "beautifulrust Dataflow — identity + outbox",
+    "title": "beautiful-rust Dataflow — identity + outbox",
     "quality_profile": "showcase",
     "output": "database-dataflow.dataflow.html"
   },

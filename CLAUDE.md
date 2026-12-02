@@ -1,4 +1,4 @@
-# beautifulrust — agent instructions
+# beautiful-rust — agent instructions
 
 <!-- model-routing:ollama -->
 ## Model routing (Claude Code + Ollama)

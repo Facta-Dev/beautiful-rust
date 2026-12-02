@@ -22,7 +22,7 @@ server, described [below](#the-mcp-server).
 ## The MCP server
 
 The ChatGPT / Codex plugin also connects to a remote MCP server at
-`https://mcp.beautifulrust.dev/mcp`. It has three read-only tools that look up Beautiful
+`https://mcp.beautiful-rust.dev/mcp`. It has three read-only tools that look up Beautiful
 Rust's rules, explain Rust lints, and read crate versions from crates.io. It needs no
 account and no sign-in.
 

@@ -6,9 +6,9 @@ All notable changes to this project are listed here. Versions follow
 
 ## [Unreleased]
 
-- Added [`beautifuldevops`](https://github.com/Facta-Dev/beautifuldevops) as the fifteenth implementation; the series now reads fifteen implementations in the README and routing rule. The kit count stays thirteen.
+- Added [`beautiful-devops`](https://github.com/Facta-Dev/beautiful-devops) as the fifteenth implementation; the series now reads fifteen implementations in the README and routing rule. The kit count stays thirteen.
 
-- Added [`beautifulmcp`](https://github.com/Facta-Dev/beautifulmcp) as the fourteenth implementation; the series now reads fourteen implementations in the README and routing rule. The kit count stays thirteen.
+- Added [`beautiful-mcp`](https://github.com/Facta-Dev/beautiful-mcp) as the fourteenth implementation; the series now reads fourteen implementations in the README and routing rule. The kit count stays thirteen.
 
 - Documented the pre-code design contract ([`PLAYBOOK_BLUEPRINT.md`](https://github.com/Facta-Dev/ai-coding-playbook/blob/main/PLAYBOOK_BLUEPRINT.md)) in the routing rule and README; corrected the series count to thirteen.
 
@@ -27,7 +27,7 @@ The Beautiful Rust MCP server, and a Codex and ChatGPT plugin that uses it. Than
   and `scripts/check-skill.py` now checks the manifest against OpenAI's field limits and
   keeps its version in step with the Claude Code manifest. `PRIVACY.md` states that the
   skills collect nothing. Requested by @Castor6 in #7.
-- **An MCP server** at `https://mcp.beautifulrust.dev/mcp`. `mcp/` is a Vercel Function
+- **An MCP server** at `https://mcp.beautiful-rust.dev/mcp`. `mcp/` is a Vercel Function
   with three read-only tools: `search_guidance` returns the matching sections of the
   skills and reference digests with links and sources, `explain_lint` explains any rustc
   or clippy lint and how `lints/lints.toml` sets it, and `get_crate_versions` reads the
@@ -36,7 +36,7 @@ The Beautiful Rust MCP server, and a Codex and ChatGPT plugin that uses it. Than
   toolchain, and CI type-checks, bundles, and tests it. The plan is in
   `docs/mcp-server-plan.md`.
 - **The plugin's MCP declaration and review cases.** `mcp.json` points the ChatGPT /
-  Codex plugin at `https://mcp.beautifulrust.dev/mcp`, `plugin.json` carries the 5
+  Codex plugin at `https://mcp.beautiful-rust.dev/mcp`, `plugin.json` carries the 5
   positive and 3 negative test cases OpenAI's review needs, and the packaged ZIP includes
   `mcp.json`. `scripts/check-skill.py` checks both: one remote HTTPS server with no
   headers, and exactly 5 and 3 complete test cases. `PRIVACY.md` covers the server.

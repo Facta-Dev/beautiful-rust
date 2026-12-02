@@ -3,7 +3,7 @@
   "mcpServers": {
     "beautiful-rust": {
       "type": "streamable-http",
-      "url": "https://mcp.beautifulrust.dev/mcp"
+      "url": "https://mcp.beautiful-rust.dev/mcp"
     }
   }
 }
