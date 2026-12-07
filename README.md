@@ -345,18 +345,23 @@ it while coding:
 
 This repo ships eight [Archify](https://github.com/tt-a1i/archify) diagrams under
 [`docs/architecture/`](docs/architecture/README.md), each explorable as a standalone HTML
-page. They document the backend-rust contract this guidance is distilled from.
+page with an SVG export. They document the backend-rust contract this guidance is
+distilled from.
 
-| Diagram | What it shows |
-|---|---|
-| [c4-containers](docs/architecture/c4-containers.html) | Container view: clients → edge nginx → axum API + Postgres, OIDC provider, mail and OTLP vendors |
-| [services-slices](docs/architecture/services-slices.architecture.html) | Crate topology: composition root, feature slices, platform crates, shared kernel |
-| [auth-algorithm](docs/architecture/auth-algorithm.workflow.html) | The auth algorithm as gated steps: code, gates, token minting, refresh rotation |
-| [outbox-algorithm](docs/architecture/outbox-algorithm.workflow.html) | Durable mail delivery on the zero-broker `email_jobs` outbox: claim, send, backoff |
-| [auth-sequence](docs/architecture/auth-sequence.sequence.html) | The full auth request chain across client, API, Postgres, worker and mail vendor |
-| [outbox-sequence](docs/architecture/outbox-sequence.sequence.html) | The worker's message trace: enqueue, claim, send, retry, purge |
-| [database-dataflow](docs/architecture/database-dataflow.dataflow.html) | Where identity data goes: tables, outbox rows, delivery and ledgers |
-| [runtime-lifecycle](docs/architecture/runtime-lifecycle.lifecycle.html) | Process states: boot → wire → serve → readyz → request flow, with the drain loop |
+<p align="center">
+  <img src="docs/architecture/c4-containers.svg" alt="C4 container diagram of the backend-rust contract: browser and CLI clients reach an edge nginx that fronts the axum API with PostgreSQL 17 behind the sqlx pool, the OIDC provider stands in front of the warden guard, and mail and OTLP vendors leave through port traits">
+</p>
+
+| Diagram | SVG | What it shows |
+|---|---|---|
+| [c4-containers](docs/architecture/c4-containers.html) | [svg](docs/architecture/c4-containers.svg) | Container view: clients → edge nginx → axum API + Postgres, OIDC provider, mail and OTLP vendors |
+| [services-slices](docs/architecture/services-slices.architecture.html) | [svg](docs/architecture/services-slices.architecture.svg) | Crate topology: composition root, feature slices, platform crates, shared kernel |
+| [auth-algorithm](docs/architecture/auth-algorithm.workflow.html) | [svg](docs/architecture/auth-algorithm.workflow.svg) | The auth algorithm as gated steps: code, gates, token minting, refresh rotation |
+| [outbox-algorithm](docs/architecture/outbox-algorithm.workflow.html) | [svg](docs/architecture/outbox-algorithm.workflow.svg) | Durable mail delivery on the zero-broker `email_jobs` outbox: claim, send, backoff |
+| [auth-sequence](docs/architecture/auth-sequence.sequence.html) | [svg](docs/architecture/auth-sequence.sequence.svg) | The full auth request chain across client, API, Postgres, worker and mail vendor |
+| [outbox-sequence](docs/architecture/outbox-sequence.sequence.html) | [svg](docs/architecture/outbox-sequence.sequence.svg) | The worker's message trace: enqueue, claim, send, retry, purge |
+| [database-dataflow](docs/architecture/database-dataflow.dataflow.html) | [svg](docs/architecture/database-dataflow.dataflow.svg) | Where identity data goes: tables, outbox rows, delivery and ledgers |
+| [runtime-lifecycle](docs/architecture/runtime-lifecycle.lifecycle.html) | [svg](docs/architecture/runtime-lifecycle.lifecycle.svg) | Process states: boot → wire → serve → readyz → request flow, with the drain loop |
 
 ## Layout
 
