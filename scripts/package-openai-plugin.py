@@ -38,7 +38,10 @@ def package_files(root: Path) -> List[Path]:
     files.update(Path(name) for name in OPTIONAL_TOP_LEVEL if (root / name).is_file())
     for key in ("composerIcon", "logo", "composerIconDark", "logoDark"):
         if key in interface:
-            files.add(Path(interface[key]))
+            relative = Path(interface[key])
+            if relative.is_absolute() or ".." in relative.parts:
+                raise ValueError("path escapes root: %s" % relative)
+            files.add(relative)
     for path in (root / "skills").rglob("*"):
         relative = path.relative_to(root)
         if path.is_dir() or path.name in EXCLUDED_NAMES:
@@ -82,7 +85,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     )
     try:
         files = build(root, out)
-    except (FileNotFoundError, KeyError) as exc:
+    except (FileNotFoundError, KeyError, ValueError) as exc:
         print("package-openai-plugin: %s" % exc, file=sys.stderr)
         return 1
     print("Wrote %s (%d files)" % (out, len(files)))

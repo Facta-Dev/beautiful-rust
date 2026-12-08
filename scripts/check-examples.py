@@ -36,7 +36,7 @@ DOC_GLOBS = (
 )
 FENCE_RE = re.compile(r"^(\s*)(`{3,}|~{3,})\s*([^`\s]*)")
 # A function body that is only a placeholder, e.g. `fn f() -> bool { /* ... */ }`.
-FN_PLACEHOLDER_RE = re.compile(r"(\)\s*(?:->\s*[^{;]+?)?)\{\s*/\*\s*\.\.\.\s*\*/\s*\}")
+FN_PLACEHOLDER_RE = re.compile(r"(\)[ \t]*(?:->[ \t]*[^{;]+?)?)\{[ \t]*/\*[ \t]*\.\.\.[ \t]*\*/[ \t]*\}")
 CODE = "{code}"
 ALLOWS = (
     "#![allow(dead_code, unused, unreachable_code, clippy::all)]\n"
