@@ -31,6 +31,15 @@ the skill so the agent can consult the original reasoning when it needs to:
 
 Where the sources disagree, the skill picks a side and says why.
 
+### Changelog
+
+Every change to this repository is recorded in [CHANGELOG.md](CHANGELOG.md) — Keep a
+Changelog format, dated entries, newest first (see CLAUDE.md for the convention).
+Latest, in one line: the sibling registry grew to the twenty-one Beautiful
+implementations, adding the devops CLI, mobile and extension companions, and this
+repository established the dated-changelog convention that records each session's
+change alongside it.
+
 ## The playbooks
 
 These skills are the runnable, machine-checked enforcement of the
