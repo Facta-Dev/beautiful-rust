@@ -18,6 +18,12 @@ All notable changes to this project are listed here. Versions follow
   keeps every sibling routing rule aligned with the registry, so cross-repo references
   resolve to the full companion series.
 - Established the changelog convention: every change to this repository ships a dated entry here in the same change; README.md carries the synthesis and link.
+- Added the `robustness-reviewer` agent to the kit plane (`.claude/agents/core/`), with
+  a CREDITS.md beside it: reviews `<app>` changes for bounded failure — bounded time,
+  recovery, redelivery, error surface — and reports a severity-ranked findings list with
+  a failure-mode ledger. It is a Facta-Dev customization of the ei2 `aap-robustness`
+  fault-tolerance methodology (MIT), re-anchored to the playbook contracts this
+  repository implements.
 
 ## [Unreleased]
 

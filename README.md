@@ -36,9 +36,10 @@ Where the sources disagree, the skill picks a side and says why.
 Every change to this repository is recorded in [CHANGELOG.md](CHANGELOG.md) — Keep a
 Changelog format, dated entries, newest first (see CLAUDE.md for the convention).
 Latest, in one line: the sibling registry grew to the twenty-one Beautiful
-implementations, adding the devops CLI, mobile and extension companions, and this
+implementations, adding the devops CLI, mobile and extension companions, this
 repository established the dated-changelog convention that records each session's
-change alongside it.
+change alongside it, and the kit plane gained a `core/robustness-reviewer` agent —
+a Facta-Dev customization of the ei2 aap-robustness fault-tolerance methodology.
 
 ## The playbooks
 
@@ -134,7 +135,9 @@ passed 29 of 30 checks against 24 of 30 without it. See [Testing the skills](#te
 This repo carries the `rust` kit plane from
 [`ai-coding-playbook`](https://github.com/Facta-Dev/ai-coding-playbook):
 `.claude/agents`, `.claude/skills`, `.claude/commands`, and the
-`model-routing:ollama` block in `CLAUDE.md`.
+`model-routing:ollama` block in `CLAUDE.md`. Some agents in this pack are
+Facta-Dev customizations of ei2 methodology agents
+(https://facta.dev/products/ei2), used under their MIT license.
 
 Verify or repair the wiring from the playbook checkout:
 
