@@ -541,13 +541,16 @@ are MIT licensed (see [LICENSE](LICENSE)). The crab is a crab, not the Rust masc
 ## Siblings
 
 Beautiful Rust is part of the Beautiful series for the facta playbooks, the
-18 implementations of [ai-coding-playbook](https://github.com/Facta-Dev/ai-coding-playbook):
+21 implementations of [ai-coding-playbook](https://github.com/Facta-Dev/ai-coding-playbook):
 [beautiful-android](https://github.com/Facta-Dev/beautiful-android),
 [beautiful-cli](https://github.com/Facta-Dev/beautiful-cli),
 [beautiful-cli-rust](https://github.com/Facta-Dev/beautiful-cli-rust),
 [beautiful-desktop-gpui](https://github.com/Facta-Dev/beautiful-desktop-gpui),
 [beautiful-devops](https://github.com/Facta-Dev/beautiful-devops),
+[beautiful-devops-cli](https://github.com/Facta-Dev/beautiful-devops-cli),
+[beautiful-devops-extension](https://github.com/Facta-Dev/beautiful-devops-extension),
 [beautiful-devops-frontend](https://github.com/Facta-Dev/beautiful-devops-frontend),
+[beautiful-devops-mobile](https://github.com/Facta-Dev/beautiful-devops-mobile),
 [beautiful-electron](https://github.com/Facta-Dev/beautiful-electron),
 [beautiful-extension](https://github.com/Facta-Dev/beautiful-extension),
 [beautiful-go](https://github.com/Facta-Dev/beautiful-go),
@@ -561,7 +564,7 @@ Beautiful Rust is part of the Beautiful series for the facta playbooks, the
 [beautiful-react-native](https://github.com/Facta-Dev/beautiful-react-native).
 
 The playbook is the normative 1 in the 1:n series; this repository is one of the
-18 implementations, and every sibling ships the same three-skill shape.
+21 implementations, and every sibling ships the same three-skill shape.
 
 ## License
 
