@@ -27,6 +27,11 @@ All notable changes to this project are listed here. Versions follow
 
 ## [Unreleased]
 
+## [1.6.1] - 2026-12-14
+
+Released with this date's content: see the details below.
+
+
 - Added an Open Code Review (`ocr`) pre-pass to the `review` skill: `ocr delegate preview|rule` selects the reviewable files and seeds the rule set, and a native `ocr review --model <tier>` pass can fold its line-level findings into the verdict.
 - Added [`beautiful-devops`](https://github.com/Facta-Dev/beautiful-devops) as the fifteenth implementation; the series now reads fifteen implementations in the README and routing rule. The kit count stays thirteen.
 
@@ -221,11 +226,12 @@ First release.
 - Packaged as a Claude Code plugin that is its own marketplace.
 - MIT license, source attribution, and a plugin icon.
 
-[Unreleased]: https://github.com/morganlinton/BeautifulRust/compare/v1.6.0...HEAD
+[Unreleased]: https://github.com/morganlinton/BeautifulRust/compare/v1.6.1...HEAD
 [1.6.0]: https://github.com/morganlinton/BeautifulRust/compare/v1.5.0...v1.6.0
 [1.5.0]: https://github.com/morganlinton/BeautifulRust/compare/v1.4.0...v1.5.0
 [1.4.0]: https://github.com/morganlinton/BeautifulRust/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/morganlinton/BeautifulRust/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/morganlinton/BeautifulRust/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/morganlinton/BeautifulRust/compare/v1.0.0...v1.1.0
+[1.6.1]: https://github.com/Facta-Dev/beautiful-rust/compare/v1.6.0...v1.6.1
 [1.0.0]: https://github.com/morganlinton/BeautifulRust/releases/tag/v1.0.0
